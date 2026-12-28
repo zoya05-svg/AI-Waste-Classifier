@@ -1,0 +1,11 @@
+﻿__pycache__/
+.venv/
+venv/
+.env
+Dataset/
+*.h5
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.zip
